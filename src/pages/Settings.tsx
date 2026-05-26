@@ -23,14 +23,16 @@ export default function Settings() {
             <div>
               <h3 className="font-medium text-lg mb-1">Hour of Mercy Alert</h3>
               <p className="text-zinc-600 dark:text-zinc-400 text-sm">
-                Receive a graceful system notification every day at 3:00 PM local time. If disabled, alerts only show while the app is open.
+                Receive a system notification at 3:00 PM local time while the app is open. iPhone Safari and most browsers do not allow this static app to schedule background notifications after it is closed.
               </p>
             </div>
             <button 
+              type="button"
               onClick={toggleNotifications}
               className={`relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-red-600 focus:ring-offset-2 ${isNotificationsEnabled ? 'bg-red-600' : 'bg-zinc-200 dark:bg-zinc-700'}`}
               role="switch"
               aria-checked={isNotificationsEnabled}
+              aria-label="Toggle Hour of Mercy notifications"
             >
               <span className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out ${isNotificationsEnabled ? 'translate-x-5' : 'translate-x-0'}`} />
             </button>
@@ -50,7 +52,7 @@ export default function Settings() {
         <div className="py-4 space-y-4">
           <h3 className="font-medium text-lg">About This App</h3>
           <p className="text-zinc-600 dark:text-zinc-400 text-sm leading-relaxed">
-            The Chaplet of Divine Mercy is a Roman Catholic devotion based on the requested visions of Jesus by St. Mary Faustina Kowalska (1905–1938).
+            The Chaplet of Divine Mercy is a Roman Catholic devotion associated with the private revelations reported by St. Maria Faustina Kowalska (1905-1938).
           </p>
           <div className="bg-zinc-100 dark:bg-zinc-800/50 p-4 rounded-lg text-sm text-zinc-700 dark:text-zinc-300">
             <strong>Theological Note:</strong> Private revelations, like those of St. Faustina, do not add to the public deposit of faith (Public Revelation). They are voluntary devotional aids meant to help live the Gospel more fully.

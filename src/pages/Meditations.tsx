@@ -22,6 +22,12 @@ export default function Meditations() {
               {meditation.text}
             </p>
 
+            {meditation.sourceNote && (
+              <p className="mt-4 text-xs text-zinc-500 dark:text-zinc-400">
+                {meditation.sourceNote}
+              </p>
+            )}
+
             <div className="mt-6 bg-zinc-50 dark:bg-zinc-950 p-4 rounded-xl flex items-start gap-3">
               <HeartHandshake className="text-red-600 dark:text-red-500 shrink-0 mt-0.5" size={18} />
               <p className="text-sm font-medium text-zinc-800 dark:text-zinc-200">

@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { CHAPLET_SEQUENCE } from '../data/chapletData';
 import { ChevronRight, ChevronLeft, RotateCcw, Play, Pause, Settings2, Music, Volume2, Bell } from 'lucide-react';
 import { playSoftBell } from '../utils/audio';
@@ -15,6 +16,7 @@ const PACE_MULTIPLIER = {
 
 export default function Interactive() {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   const currentIndex = useBoundStore((state) => state.beadingIndex);
   const setCurrentIndex = useBoundStore((state) => state.setBeadingIndex);
 
@@ -188,7 +190,8 @@ export default function Interactive() {
       {/* Top Navigation */}
       <div className="flex items-center justify-between p-4 bg-white dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800 shadow-sm relative z-20">
         <button 
-          onClick={() => window.history.back()}
+          type="button"
+          onClick={() => navigate('/')}
           className="p-2 text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 font-medium text-sm transition-colors"
           aria-label="Exit interactive mode"
         >
@@ -234,6 +237,7 @@ export default function Interactive() {
 
         <div className="flex gap-1">
           <button 
+            type="button"
             onClick={() => setShowSettings(!showSettings)}
             className="p-2 text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
             aria-label="Timing Settings"
@@ -241,6 +245,7 @@ export default function Interactive() {
             <Settings2 size={20} />
           </button>
           <button 
+            type="button"
             onClick={handleReset}
             className="p-2 text-zinc-400 hover:text-red-600 transition-colors"
             aria-label="Reset Chaplet"
@@ -273,7 +278,13 @@ export default function Interactive() {
               </div>
             </div>
 
-            <div className="flex justify-between items-center bg-zinc-100 dark:bg-zinc-800 p-3 rounded-lg cursor-pointer" onClick={() => setUseBell(!useBell)}>
+            <button
+              type="button"
+              className="flex w-full justify-between items-center bg-zinc-100 dark:bg-zinc-800 p-3 rounded-lg text-left focus:outline-none focus:ring-2 focus:ring-red-600"
+              onClick={() => setUseBell(!useBell)}
+              role="switch"
+              aria-checked={useBell}
+            >
                <div className="flex items-center gap-2">
                 <Bell size={18} className={useBell ? 'text-red-600' : 'text-zinc-400'} />
                 <div>
@@ -284,7 +295,7 @@ export default function Interactive() {
               <div className={`w-10 h-5 rounded-full relative transition-colors ${useBell ? 'bg-red-600' : 'bg-zinc-300 dark:bg-zinc-600'}`}>
                 <div className={`w-4 h-4 bg-white rounded-full absolute top-0.5 transition-transform ${useBell ? 'translate-x-5' : 'translate-x-0.5'}`} />
               </div>
-            </div>
+            </button>
 
             <div className="bg-zinc-100 dark:bg-zinc-800 p-3 rounded-lg space-y-3">
               <div className="flex items-center justify-between">
@@ -309,12 +320,12 @@ export default function Interactive() {
                     onChange={(e) => setBgVolume(parseFloat(e.target.value))}
                     className="flex-1 accent-blue-500"
                   />
-                  <button onClick={() => setBgMusic(null)} className="text-xs text-red-500">Remove</button>
+                  <button type="button" onClick={() => setBgMusic(null)} className="text-xs text-red-500">Remove</button>
                 </div>
               )}
             </div>
             
-            <button onClick={() => setShowSettings(false)} className="w-full py-2 text-center text-sm font-medium text-zinc-500 hover:text-zinc-900 border-t border-zinc-200 dark:border-zinc-700 mt-2 pt-4">
+            <button type="button" onClick={() => setShowSettings(false)} className="w-full py-2 text-center text-sm font-medium text-zinc-500 hover:text-zinc-900 border-t border-zinc-200 dark:border-zinc-700 mt-2 pt-4">
                Close Settings
             </button>
           </div>
@@ -368,6 +379,7 @@ export default function Interactive() {
       <div className="bg-white dark:bg-zinc-900 border-t border-zinc-200 dark:border-zinc-800 p-4 pb-safe z-20">
         <div className="max-w-md mx-auto flex items-center justify-between gap-3">
           <button
+            type="button"
             onClick={handlePrev}
             disabled={isFirst}
             className="flex-1 py-4 flex items-center justify-center gap-2 rounded-xl bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-300 disabled:opacity-50 disabled:cursor-not-allowed transition-colors font-medium active:scale-[0.98]"
@@ -379,6 +391,7 @@ export default function Interactive() {
           </button>
           
           <button
+            type="button"
             onClick={toggleTimingMode}
             disabled={isFinished}
             className={`w-16 h-16 rounded-full flex flex-shrink-0 items-center justify-center transition-all ${isTimingMode && !isPaused ? 'bg-zinc-800 text-white dark:bg-zinc-200 dark:text-black shadow-inner shadow-black/20' : 'bg-red-50 text-red-600 dark:bg-red-900/30 dark:text-red-400 border border-red-200 dark:border-red-800'} disabled:opacity-50`}
@@ -388,6 +401,7 @@ export default function Interactive() {
           </button>
 
           <button
+            type="button"
             onClick={handleNext}
             disabled={isFinished}
             className="flex-1 py-4 flex items-center justify-center gap-2 rounded-xl bg-red-700 hover:bg-red-800 disabled:bg-zinc-300 dark:disabled:bg-zinc-800 disabled:text-zinc-500 text-white disabled:cursor-not-allowed transition-colors font-medium shadow-md shadow-red-700/20 active:scale-[0.98]"

@@ -6,17 +6,23 @@ import App from './App.tsx'
 import './index.css'
 import './i18n'
 
-// Register Service Worker for PWA offline support
-const updateSW = registerSW({
-  onNeedRefresh() {
-    if (confirm('New content available. Reload?')) {
+if ('serviceWorker' in navigator) {
+  const updateSW = registerSW({
+    immediate: true,
+    onNeedRefresh() {
       updateSW(true)
-    }
-  },
-  onOfflineReady() {
-    console.log('App ready to work offline')
-  },
-})
+    },
+    onRegisteredSW(_swUrl, registration) {
+      registration?.update()
+    },
+    onOfflineReady() {
+      console.info('App ready to work offline')
+    },
+    onRegisterError(error) {
+      console.error('Service worker registration failed', error)
+    },
+  })
+}
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

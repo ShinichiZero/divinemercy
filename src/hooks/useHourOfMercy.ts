@@ -4,6 +4,7 @@ const STORAGE_KEY = 'divine-mercy-notifications';
 
 export function useHourOfMercy() {
   const [isNotificationsEnabled, setIsNotificationsEnabled] = useState(() => {
+    if (typeof localStorage === 'undefined') return false;
     return localStorage.getItem(STORAGE_KEY) === 'true';
   });
 
@@ -76,7 +77,7 @@ export function useHourOfMercy() {
       if (isNotificationsEnabled && 'Notification' in window && Notification.permission === 'granted') {
         new Notification("Hour of Mercy", {
           body: message,
-          icon: '/icons/pwa-192x192.png'
+          icon: `${import.meta.env.BASE_URL}icons/icon.svg`
         });
       } else {
         // Fallback to polite in-app alert if screen is active

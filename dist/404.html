@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var base = '/divinemercy/';
+        var path = window.location.pathname;
+        var relativePath = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\/+/, '');
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        window.location.replace(base + '#/' + relativePath + search + hash);
+      }());
+    </script>
+  </head>
+  <body>
+    Redirecting...
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Routes, Route } from 'react-router-dom';
 import AppShell from './components/layout/AppShell';
 import Home from './pages/Home';
 import Guide from './pages/Guide';
@@ -19,6 +19,7 @@ function App() {
         <Route path="promises" element={<Promises />} />
         <Route path="meditations" element={<Meditations />} />
         <Route path="settings" element={<Settings />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
   );

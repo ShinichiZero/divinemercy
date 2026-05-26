@@ -51,7 +51,7 @@ export const PROMISES: DivineMercyPromise[] = [
     title: 'Complete Forgiveness of Sins and Punishment',
     quote: "The soul that will go to Confession and receive Holy Communion shall obtain complete forgiveness of sins and punishment. On that day all the divine floodgates through which grace flow are opened.",
     diaryParagraph: 699,
-    theologicalNote: "This extraordinary grace (Plenary Indulgence) requires detachment from sin, sacramental Confession, and Holy Communion. It highlights the power of the Sacraments."
+    theologicalNote: "This extraordinary grace should not be presented as automatic. The Church also grants a plenary indulgence for Divine Mercy Sunday under the usual conditions. Both point back to repentance, Confession, Holy Communion, prayer, and trust in God's mercy."
   },
   {
     id: 'hour-mercy',

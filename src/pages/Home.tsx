@@ -156,7 +156,7 @@ export default function Home() {
 
 // Hook to check online status
 function useOfflineStatus() {
-  const [isOffline, setIsOffline] = useState(!navigator.onLine);
+  const [isOffline, setIsOffline] = useState(() => typeof navigator !== 'undefined' && !navigator.onLine);
 
   useEffect(() => {
     function handleOnline() { setIsOffline(false); }
@@ -175,8 +175,10 @@ function useOfflineStatus() {
 }
 
 function InstallPrompt() {
+  if (typeof window === 'undefined' || typeof navigator === 'undefined') return null;
+
   const isIos = /ipad|iphone|ipod/.test(navigator.userAgent.toLowerCase());
-  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || ('standalone' in navigator && (navigator as any).standalone === true);
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || ('standalone' in navigator && (navigator as Navigator & { standalone?: boolean }).standalone === true);
 
   if (!isIos || isStandalone) return null;
 

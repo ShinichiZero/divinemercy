@@ -3,14 +3,16 @@ export interface Meditation {
   title: string;
   text: string;
   action: string;
+  sourceNote?: string;
 }
 
 export const MEDITATIONS: Meditation[] = [
   {
     id: 'jesus-mercy',
     title: 'Jesus and Divine Mercy',
-    text: '“Pray, hope, and don’t worry.” These words remind us that anxiety solves nothing. Jesus instituted the Sacrament of Reconciliation as the true Tribunal of Mercy. No matter how deep the wound of sin, His mercy is deeper still. When we kneel in the confessional, we meet Him directly.',
-    action: 'Today, make an Act of Contrition and plan your next Confession.'
+    text: 'Catholic tradition often summarizes Padre Pio’s counsel as a call to pray, hope, and entrust anxiety to God. The Sacrament of Reconciliation is a privileged encounter with Christ’s mercy; no wound of sin is beyond His grace when we turn back with contrition.',
+    action: 'Today, make an Act of Contrition and plan your next Confession.',
+    sourceNote: 'Paraphrased devotional reflection; not presented as a verified verbatim quotation.'
   },
   {
     id: 'bvm',

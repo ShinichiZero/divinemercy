@@ -49,6 +49,7 @@ const ANNOTATIONS: Annotation[] = [
 
 export default function ImageExplainer() {
   const [activeId, setActiveId] = useState<string | null>(null);
+  const imageSrc = `${import.meta.env.BASE_URL}images/vilnius-image.jpg`;
 
   return (
     <div className="space-y-8 animate-in fade-in duration-500 pb-12">
@@ -61,7 +62,7 @@ export default function ImageExplainer() {
 
       <div className="relative max-w-sm mx-auto bg-zinc-900 rounded-xl overflow-hidden shadow-2xl pb-8 border border-zinc-200 dark:border-zinc-800">
         <img 
-          src="/images/vilnius-image.jpg" 
+          src={imageSrc}
           alt="The Original Divine Mercy Image painted in Vilnius, showing Jesus with rays of red and pale light issuing from His heart."
           className="w-full h-auto object-contain bg-black"
         />
@@ -112,7 +113,7 @@ export default function ImageExplainer() {
          <div className="flex gap-3 text-zinc-700 dark:text-zinc-300">
            <Info className="shrink-0 text-zinc-500" />
            <p>
-             <strong>Role of St. Faustina:</strong> As a cloistered Polish nun, Faustina Kowalska kept a diary of immense mystical experiences. She is officially recognized as a saint, yet the Church teaches that her visions are exactly that—private devotional aids. We trace this devotion ultimately back to God's public revelation of mercy in the Gospel, centered essentially on Christ's Sacrifice on the Cross.
+             <strong>Role of St. Faustina:</strong> As a cloistered Polish nun, Faustina Kowalska kept a diary of reported mystical experiences. She is officially recognized as a saint, yet the Church treats private revelations as devotional aids rather than additions to Scripture and Tradition. This devotion ultimately points back to God's public revelation of mercy in the Gospel, centered on Christ's Sacrifice on the Cross.
            </p>
          </div>
       </div>

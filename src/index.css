@@ -11,8 +11,31 @@
 }
 
 @layer base {
+  html {
+    min-height: 100%;
+  }
+
   body {
     -webkit-tap-highlight-color: transparent;
+    min-height: 100%;
+    overscroll-behavior-y: none;
     @apply bg-mercy-ivory text-mercy-blue;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
   }
 }

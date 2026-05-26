@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Divine Mercy app icon</title>
+  <desc id="desc">A red cross with pale and red rays on a blue field.</desc>
+  <rect width="512" height="512" rx="96" fill="#1A365D"/>
+  <path d="M256 82v262" stroke="#FDFBF7" stroke-width="44" stroke-linecap="round"/>
+  <path d="M160 174h192" stroke="#FDFBF7" stroke-width="44" stroke-linecap="round"/>
+  <path d="M242 270 132 448" stroke="#DBEAFE" stroke-width="42" stroke-linecap="round"/>
+  <path d="M270 270 380 448" stroke="#C53030" stroke-width="42" stroke-linecap="round"/>
+  <circle cx="256" cy="254" r="32" fill="#FDFBF7"/>
+</svg>

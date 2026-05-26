@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Główna",
+    "guide": "Przewodnik",
+    "pray": "Módl się",
+    "settings": "Ustawienia"
+  },
+  "home": {
+    "trust": "Jezu ufam Tobie.",
+    "subtitle": "Witamy w Koronce do Miłosierdzia Bożego. Módl się, czytaj obietnice i poznaj kult.",
+    "begin": "Rozpocznij Koronkę",
+    "image": "Obraz",
+    "promises": "Obietnice",
+    "meditations": "Rozważania",
+    "hour_of_mercy": "Godzina Miłosierdzia",
+    "it_is_hour": "Trwa Godzina Miłosierdzia.",
+    "until": "do 15:00",
+    "hour_desc": "Godzina 15:00 to tradycyjnie czas śmierci Chrystusa. To godzina wielkiego miłosierdzia.",
+    "offline_ready": "Działa offline",
+    "resume": "Wznów Koronkę",
+    "todays_meditation": "Rozważanie na Dziś"
+  },
+  "interactive": {
+    "close": "Zamknij",
+    "remaining": "pozostało",
+    "completed": "Ukończyłeś Koronkę.",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "repeat_3x": "(Powtórz trzy razy)",
+    "pace": "Tempo",
+    "auto_advance": "Prędkość automatyczna",
+    "transition_bell": "Dzwonek",
+    "soft_sound": "Dźwięk między modlitwami",
+    "bg_music": "Muzyka w Tle",
+    "choose_file": "Wybierz Plik",
+    "remove": "Usuń",
+    "close_settings": "Zamknij",
+    "reset_confirm": "Zresetować postęp?"
+  },
+  "settings": {
+    "title": "Ustawienia i Info",
+    "language": "Język",
+    "display": "Motyw",
+    "display_desc": "Dostosowuje się do motywu systemowego Jasny/Ciemny.",
+    "haptics": "Wibracje",
+    "haptics_desc": "Włączone, jeśli urządzenie obsługuje.",
+    "hour_alert": "Powiadomienie o 15:00",
+    "hour_alert_desc": "Otrzymuj systemowe powiadomienie codziennie o 15:00.",
+    "about": "O aplikacji",
+    "about_desc": "Koronka do Miłosierdzia Bożego oparta o objawienia Św. Faustyny.",
+    "theological_note": "Nota Teologiczna: Objawienia prywatne nie dodają nic do Objawienia Publicznego. Są pomocą dewocyjną.",
+    "privacy": "Ta aplikacja działa w pełni offline i nie śledzi użytkowników."
+  }
+}

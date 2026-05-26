@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "guide": "Guida",
+    "pray": "Prega",
+    "settings": "Impostazioni"
+  },
+  "home": {
+    "trust": "Gesù, confido in Te.",
+    "subtitle": "Benvenuto alla Coroncina della Divina Misericordia. Prega e leggi le promesse.",
+    "begin": "Inizia la Coroncina",
+    "image": "L'Immagine",
+    "promises": "Promesse",
+    "meditations": "Meditazioni",
+    "hour_of_mercy": "Ora della Misericordia",
+    "it_is_hour": "È l'Ora della Misericordia.",
+    "until": "alle 15:00",
+    "hour_desc": "Le ore 15:00 sono associate alla morte di Cristo. È un'ora di grande misericordia.",
+    "offline_ready": "Disponibile offline",
+    "resume": "Riprendi Coroncina",
+    "todays_meditation": "Riflessione di Oggi"
+  },
+  "interactive": {
+    "close": "Chiudi",
+    "remaining": "rimanenti",
+    "completed": "Hai completato la Coroncina.",
+    "back": "Indietro",
+    "next": "Avanti",
+    "repeat_3x": "(Ripeti tre volte)",
+    "pace": "Velocità",
+    "auto_advance": "Avanzamento automatico",
+    "transition_bell": "Campanella",
+    "soft_sound": "Suono tra le preghiere",
+    "bg_music": "Musica di Sottofondo",
+    "choose_file": "Scegli File",
+    "remove": "Rimuovi",
+    "close_settings": "Chiudi",
+    "reset_confirm": "Reimpostare i progressi?"
+  },
+  "settings": {
+    "title": "Impostazioni e Info",
+    "language": "Lingua",
+    "display": "Modalità Schermo",
+    "display_desc": "Segue le impostazioni di sistema Chiaro/Scuro.",
+    "haptics": "Vibrazione (Feed aptico)",
+    "haptics_desc": "Attivato se supportato dal dispositivo.",
+    "hour_alert": "Allarme Ora della Misericordia",
+    "hour_alert_desc": "Ricevi una notifica ogni giorno alle 15:00.",
+    "about": "Informazioni sull'App",
+    "about_desc": "La Coroncina è una devozione basata sulle visioni di S. Faustina.",
+    "theological_note": "Nota Teologica: Le rivelazioni private non aggiungono nulla alla rivelazione pubblica. Sono aiuti devozionali.",
+    "privacy": "Questa app funziona offline e non traccia i dati."
+  }
+}

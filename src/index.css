@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mercy-ivory: #FDFBF7;
+  --color-mercy-blue: #1A365D;
+  --color-mercy-blue-light: #2A4365;
+  --color-mercy-red: #9B2C2C;
+  --color-mercy-red-light: #C53030;
+  --color-mercy-pale-red: #FEE2E2;
+  --color-mercy-pale-blue: #DBEAFE;
+}
+
+@layer base {
+  body {
+    -webkit-tap-highlight-color: transparent;
+    @apply bg-mercy-ivory text-mercy-blue;
+  }
+}

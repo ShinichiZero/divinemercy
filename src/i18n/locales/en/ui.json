@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "guide": "Guide",
+    "pray": "Pray",
+    "settings": "Settings"
+  },
+  "home": {
+    "trust": "Jesus, I trust in You.",
+    "subtitle": "Welcome to the Chaplet of Divine Mercy. Pray, read promises, and learn about the devotion.",
+    "begin": "Begin Chaplet",
+    "image": "The Image",
+    "promises": "Promises",
+    "meditations": "Meditations",
+    "hour_of_mercy": "Hour of Mercy",
+    "it_is_hour": "It is the Hour of Mercy.",
+    "until": "until 3 PM",
+    "hour_desc": "3:00 PM is traditionally associated with the hour Christ died. It is an hour of great mercy.",
+    "offline_ready": "Ready offline",
+    "resume": "Resume Chaplet",
+    "todays_meditation": "Today's Focus"
+  },
+  "interactive": {
+    "close": "Close",
+    "remaining": "remaining",
+    "completed": "You have completed the Chaplet.",
+    "back": "Back",
+    "next": "Next",
+    "repeat_3x": "(Repeat three times)",
+    "pace": "Timing Pace",
+    "auto_advance": "Auto-advance speed",
+    "transition_bell": "Transition Bell",
+    "soft_sound": "Soft sound between prayers",
+    "bg_music": "Background Music",
+    "choose_file": "Choose File",
+    "remove": "Remove",
+    "close_settings": "Close Settings",
+    "reset_confirm": "Reset your progress?"
+  },
+  "settings": {
+    "title": "Settings & Info",
+    "language": "Language",
+    "display": "Display Mode",
+    "display_desc": "Defers to system Light or Dark Mode.",
+    "haptics": "Vibration (Haptics)",
+    "haptics_desc": "Enabled automatically if supported. Respects 'Reduce Motion'.",
+    "hour_alert": "Hour of Mercy Alert",
+    "hour_alert_desc": "Receive a system notification every day at 3:00 PM.",
+    "about": "About This App",
+    "about_desc": "The Chaplet of Divine Mercy is a devotion based on visions of St. Faustina.",
+    "theological_note": "Theological Note: Private revelations do not add to public revelation. They are devotional aids.",
+    "privacy": "This app is offline, has no tracking, and uses no analytics."
+  }
+}

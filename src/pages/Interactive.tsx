@@ -322,49 +322,47 @@ export default function Interactive() {
       )}
 
       {/* Main Interactive Tap Area */}
-      <div 
-        className="flex-1 overflow-y-auto w-full max-w-4xl mx-auto flex flex-col justify-center items-center text-center cursor-pointer px-6 relative mt-4"
+      <button 
+        className="flex-1 overflow-y-auto w-full max-w-4xl mx-auto flex flex-col justify-center items-center text-center cursor-pointer px-6 relative mt-4 appearance-none outline-none focus-visible:ring-4 focus-visible:ring-red-500 rounded-2xl"
         onClick={() => {
            if(isTimingMode && !isPaused) toggleTimingMode(); // tap to pause if running
            else handleNext(); // double as next if not auto
         }}
-        role="button"
-        tabIndex={0}
-        aria-label={`Current prayer: ${currentPrayer.title}. Tap or press space to advance.`}
+        aria-label={`Current prayer: ${currentPrayer.title}. ${isFinished ? 'Chaplet completed' : 'Tap or press space to advance.'}`}
       >
         {isTimingMode && !isFinished && (
-           <div className="absolute top-4 w-full max-w-md mx-auto h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+           <div className="absolute top-4 w-full max-w-md mx-auto h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden" aria-hidden="true">
              <div 
-               className={`h-full bg-red-600 transition-all duration-100 ease-linear ${isPaused ? 'opacity-50' : 'opacity-100'}`}
+               className={`h-full bg-red-600 transition-all duration-100 ease-linear motion-reduce:transition-none ${isPaused ? 'opacity-50' : 'opacity-100'}`}
                style={{ width: `${timingPercent}%` }}
              />
            </div>
         )}
-        <div aria-live="polite" className="sr-only">
-          {currentPrayer.title}. {currentPrayer.text}. Step {currentIndex + 1} of {CHAPLET_SEQUENCE.length}.
+        <div aria-live="assertive" className="sr-only">
+          {currentPrayer.title}. {currentPrayer.text}. Bead {currentIndex + 1} of {CHAPLET_SEQUENCE.length}. {isTimingMode ? (isPaused ? 'Paused.' : 'Timing auto advance playing.') : ''}
         </div>
 
-        <div className="space-y-8 animate-in fade-in zoom-in-95 duration-500 max-w-2xl">
+        <div className="space-y-8 animate-in fade-in zoom-in-95 motion-reduce:animate-none duration-500 max-w-2xl" aria-hidden="true">
           <p className="text-sm font-semibold uppercase tracking-widest text-red-700 dark:text-red-400">
             {currentPrayer.title}
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-zinc-800 dark:text-zinc-100 leading-snug md:leading-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-zinc-900 dark:text-zinc-50 leading-snug md:leading-tight">
             {currentPrayer.text}
           </h2>
           
           {(currentPrayer.id === 'opening_2' || currentPrayer.id === 'holy_god') && (
-            <p className="text-zinc-500 dark:text-zinc-400 font-serif italic text-lg opacity-80">
+            <p className="text-zinc-600 dark:text-zinc-300 font-serif italic text-lg opacity-80">
               (Repeat three times)
             </p>
           )}
 
           {isFinished && (
-            <div className="pt-8 text-zinc-500 dark:text-zinc-400 text-sm">
+            <div className="pt-8 text-zinc-600 dark:text-zinc-300 text-sm font-medium">
               You have completed the Chaplet.
             </div>
           )}
         </div>
-      </div>
+      </button>
 
       {/* Bottom Controls */}
       <div className="bg-white dark:bg-zinc-900 border-t border-zinc-200 dark:border-zinc-800 p-4 pb-safe z-20">

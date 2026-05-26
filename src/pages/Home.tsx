@@ -49,7 +49,7 @@ export default function Home() {
           to="/pray"
           className="col-span-1 sm:col-span-2 group relative overflow-hidden flex items-center justify-between p-6 bg-gradient-to-br from-mercy-red to-mercy-red-light text-white rounded-3xl transition-transform active:scale-95 shadow-[0_8px_30px_rgb(197,48,48,0.25)]"
         >
-          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay pointer-events-none group-hover:opacity-20 transition-opacity"></div>
+          <div className="absolute inset-0 bg-white/5 opacity-10 mix-blend-overlay pointer-events-none group-hover:opacity-20 transition-opacity"></div>
           <div className="flex flex-col items-start z-10">
             <span className="text-xs font-bold tracking-widest uppercase text-white/80 mb-1">
                {hasProgress ? "Continue Prayer" : "Start Praying"}
